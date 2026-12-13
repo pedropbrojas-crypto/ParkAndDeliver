@@ -27,3 +27,6 @@
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Keep the local draft report out of the public repository
+CA2_Submission_Document.docx
