@@ -1,0 +1,29 @@
+# Unity generated folders (Unity recreates these when the project opens)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Windows build output; share the build separately if your teacher needs it
+[Bb]uilds/
+
+# IDE generated files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.svclog
+*.pdb
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
